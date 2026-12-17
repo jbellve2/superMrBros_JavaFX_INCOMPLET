@@ -63,7 +63,3 @@ src/
 │       └── styles/principal.css
 └── test/java/domain/      # Proves JUnit 5
 ```
-
-## Llicència
-
-Aquest projecte es distribueix sota la llicència **MIT**. Consulta el fitxer [LICENSE](LICENSE) per als detalls.
