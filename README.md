@@ -26,7 +26,7 @@ També hi ha un botó a la pantalla per reiniciar-la.
 
 ## Requisits
 
-- **JDK 17** (el codi compila amb `sourceCompatibility` 11, però JavaFX 17 necessita una versió recent del JDK).
+- **JDK 21** (requisit tant per compilar el projecte com per executar-lo amb JavaFX 21).
 - Gradle no cal instal·lar-lo: s'utilitza el wrapper inclòs (`./gradlew`).
 
 ## Com executar-lo
